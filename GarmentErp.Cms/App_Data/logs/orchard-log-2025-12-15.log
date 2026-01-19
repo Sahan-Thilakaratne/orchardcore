@@ -1,0 +1,48 @@
+2025-12-15 15:31:52.4722|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-15 15:31:52.5139|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-15 15:31:52.5184||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-15 15:31:52.5184||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-15 15:31:52.5184||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-15 16:28:20.2186||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-15 16:28:27.0963|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-15 16:28:27.1197|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-15 16:28:27.1197||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-15 16:28:27.1197||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-15 16:28:27.1197||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-15 17:13:07.2761||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-15 17:13:22.3994|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-15 17:13:22.4245|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-15 17:13:22.4282||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-15 17:13:22.4282||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-15 17:13:22.4282||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-15 17:14:29.8956|Default|00-42039f7b1e2040c536c2830d6977b5e5-435e13113282cd45-00|8|Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery|WARN|The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached. 
+2025-12-15 17:16:59.0850||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-15 17:17:05.1363|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-15 17:17:05.1656|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-15 17:17:05.1656||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-15 17:17:05.1656||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-15 17:17:05.1656||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-15 17:27:37.8437||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-15 17:27:43.1337|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-15 17:27:43.1646|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-15 17:27:43.1646||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-15 17:27:43.1646||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-15 17:27:43.1646||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-15 22:09:06.1331|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-15 22:09:06.1618|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-15 22:09:06.1618||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-15 22:09:06.1618||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-15 22:09:06.1618||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-15 22:23:32.7229||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-15 22:23:49.9926|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-15 22:23:50.0210|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-15 22:23:50.0210||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-15 22:23:50.0210||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-15 22:23:50.0210||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-15 22:49:24.7161||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-15 22:49:32.9676|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-15 22:49:33.0007|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-15 22:49:33.0007||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-15 22:49:33.0007||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-15 22:49:33.0007||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-15 22:52:09.9359|Default|00-c5269556c5fadae96c368976edd65e46-9d3c62aae836b270-00|8|Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery|WARN|The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached. 

@@ -1,0 +1,44 @@
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@{
+    Layout = null;
+
+    // keep ReturnUrl and preserve it on POST
+    var returnUrl = Context.Request.Query["ReturnUrl"].ToString();
+}
+
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Login</title>
+</head>
+<body>
+    <form asp-area="OrchardCore.Users"
+          asp-controller="Account"
+          asp-action="Login"
+          method="post">
+
+        @Html.AntiForgeryToken()
+
+        <input type="hidden" name="ReturnUrl" value="@returnUrl" />
+
+        <label>Username or email</label>
+        <input name="UserName" autocomplete="username" />
+        <input name="UserNameOrEmail" autocomplete="username" style="display:none" />
+
+        <label>Password</label>
+        <input name="Password" type="password" autocomplete="current-password" />
+        <input name="Login.Password" type="password" style="display:none" />
+
+        <label>
+            <input name="RememberMe" type="checkbox" />
+            <input name="Login.RememberMe" type="checkbox" style="display:none" />
+            Remember me
+        </label>
+
+        <button type="submit">Continue</button>
+
+        <div asp-validation-summary="All"></div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,70 @@
+2025-12-22 10:03:16.1832|||8|Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer|WARN|The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert. 
+2025-12-22 10:03:16.2557|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 10:03:16.2557|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 10:03:16.2619||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 10:03:16.2619||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 10:03:16.2619||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 10:04:04.5121||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 10:05:33.5014|||8|Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer|WARN|The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert. 
+2025-12-22 10:05:33.5770|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 10:05:33.5770|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 10:05:33.5872||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 10:05:33.5872||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 10:05:33.5872||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 10:06:10.6405||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 10:06:18.9915|||8|Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer|WARN|The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert. 
+2025-12-22 10:06:19.0681|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 10:06:19.0681|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 10:06:19.0681||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 10:06:19.0681||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 10:06:19.0681||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 11:07:25.5758||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 11:11:13.0801|||8|Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer|WARN|The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert. 
+2025-12-22 11:11:13.1415|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 11:11:13.1440|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 11:11:13.1440||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 11:11:13.1440||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 11:11:13.1440||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 13:23:08.6113||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 13:24:11.8545|||8|Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer|WARN|The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert. 
+2025-12-22 13:24:11.8962|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 13:24:11.8962|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 13:24:11.8962||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 13:24:11.8962||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 13:24:11.8962||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 13:54:08.3195||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 13:55:17.3265|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 13:55:17.3500|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 13:55:17.3500||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 13:55:17.3500||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 13:55:17.3500||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 15:19:10.9783||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 15:38:21.1096|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 15:38:21.1367|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 15:38:21.1367||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 15:38:21.1367||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 15:38:21.1367||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 16:23:22.8869||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 16:23:37.1672|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 16:23:37.1912|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 16:23:37.1912||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 16:23:37.1912||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 16:23:37.1912||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 16:30:14.6112||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 16:30:27.7536|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 16:30:27.7843|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 16:30:27.7843||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 16:30:27.7843||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 16:30:27.7843||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 16:31:40.3361||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 16:31:46.6504|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 16:31:46.6926|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 16:31:46.6926||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 16:31:46.6926||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 16:31:46.6926||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 
+2025-12-22 16:43:08.9967||||Microsoft.Hosting.Lifetime|INFO|Application is shutting down... 
+2025-12-22 16:44:45.8205|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: https://localhost:5001 
+2025-12-22 16:44:45.8569|||14|Microsoft.Hosting.Lifetime|INFO|Now listening on: http://localhost:5000 
+2025-12-22 16:44:45.8569||||Microsoft.Hosting.Lifetime|INFO|Application started. Press Ctrl+C to shut down. 
+2025-12-22 16:44:45.8569||||Microsoft.Hosting.Lifetime|INFO|Hosting environment: Development 
+2025-12-22 16:44:45.8569||||Microsoft.Hosting.Lifetime|INFO|Content root path: C:\Users\sahanp\Desktop\orchard\New approach\GarmentErp.Cms 

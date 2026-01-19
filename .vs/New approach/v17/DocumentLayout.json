@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46696473-FD8A-F746-440A-52750A8FDC09}|Finance.Standalone\\Finance.Standalone.csproj|c:\\users\\sahanp\\desktop\\orchard\\new approach\\finance.standalone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46696473-FD8A-F746-440A-52750A8FDC09}|Finance.Standalone\\Finance.Standalone.csproj|solutionrelative:finance.standalone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46696473-FD8A-F746-440A-52750A8FDC09}|Finance.Standalone\\Finance.Standalone.csproj|c:\\users\\sahanp\\desktop\\orchard\\new approach\\finance.standalone\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{46696473-FD8A-F746-440A-52750A8FDC09}|Finance.Standalone\\Finance.Standalone.csproj|solutionrelative:finance.standalone\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46696473-FD8A-F746-440A-52750A8FDC09}|Finance.Standalone\\Finance.Standalone.csproj|c:\\users\\sahanp\\desktop\\orchard\\new approach\\finance.standalone\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{46696473-FD8A-F746-440A-52750A8FDC09}|Finance.Standalone\\Finance.Standalone.csproj|solutionrelative:finance.standalone\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46696473-FD8A-F746-440A-52750A8FDC09}|Finance.Standalone\\Finance.Standalone.csproj|c:\\users\\sahanp\\desktop\\orchard\\new approach\\finance.standalone\\controllers\\financecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46696473-FD8A-F746-440A-52750A8FDC09}|Finance.Standalone\\Finance.Standalone.csproj|solutionrelative:finance.standalone\\controllers\\financecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02154515-1D22-1450-C0ED-22765997B99F}|GarmentErp.Cms\\GarmentErp.Cms.csproj|c:\\users\\sahanp\\desktop\\orchard\\new approach\\garmenterp.cms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02154515-1D22-1450-C0ED-22765997B99F}|GarmentErp.Cms\\GarmentErp.Cms.csproj|solutionrelative:garmenterp.cms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\Finance.Standalone\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Finance.Standalone\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\Finance.Standalone\\appsettings.Development.json",
+              "RelativeToolTip": "Finance.Standalone\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T11:13:06.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\Finance.Standalone\\appsettings.json",
+              "RelativeDocumentMoniker": "Finance.Standalone\\appsettings.json",
+              "ToolTip": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\Finance.Standalone\\appsettings.json",
+              "RelativeToolTip": "Finance.Standalone\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T11:13:03.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\Finance.Standalone\\Program.cs",
+              "RelativeDocumentMoniker": "Finance.Standalone\\Program.cs",
+              "ToolTip": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\Finance.Standalone\\Program.cs",
+              "RelativeToolTip": "Finance.Standalone\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:41:37.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\GarmentErp.Cms\\Program.cs",
+              "RelativeDocumentMoniker": "GarmentErp.Cms\\Program.cs",
+              "ToolTip": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\GarmentErp.Cms\\Program.cs",
+              "RelativeToolTip": "GarmentErp.Cms\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:13:26.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FinanceController.cs",
+              "DocumentMoniker": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\Finance.Standalone\\Controllers\\FinanceController.cs",
+              "RelativeDocumentMoniker": "Finance.Standalone\\Controllers\\FinanceController.cs",
+              "ToolTip": "C:\\Users\\sahanp\\Desktop\\orchard\\New approach\\Finance.Standalone\\Controllers\\FinanceController.cs",
+              "RelativeToolTip": "Finance.Standalone\\Controllers\\FinanceController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:05:10.257Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
